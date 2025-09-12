@@ -2,6 +2,7 @@
 
 <img width="555" height="314" alt="RobotShop-Project Deploy an E -Commerce Three Tier application on AWS EKS with Helm" src="https://github.com/user-attachments/assets/2b4a7201-cf2d-49be-9607-e5c85b5acd28" />
 
+
 Stan's Robot Shop is a sample microservice application you can use as a sandbox to test and learn containerised application orchestration and monitoring techniques. It is not intended to be a comprehensive reference example of how to write a microservices application, although you will better understand some of those concepts by playing with Stan's Robot Shop. To be clear, the error handling is patchy and there is not any security built into the application.
 
 You can get more detailed information from my [blog post](https://www.instana.com/blog/stans-robot-shop-sample-microservice-application/) about this sample microservice application.
